@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>正在跳转到 shesayllc.com</title>
+  <script>
+    (function () {
+      var rawPath = window.location.pathname || "/";
+      var path = rawPath === "/index.html" ? "/" : "/" + rawPath.replace(/^\/+/, "");
+      var target = "https://shesayllc.com" + path + window.location.search + window.location.hash;
+      window.location.replace(target);
+    })();
+  </script>
+  <noscript>
+    <meta http-equiv="refresh" content="0; url=https://shesayllc.com/">
+  </noscript>
+</head>
+<body>
+  <p>网站已迁移至新域名，正在自动跳转到 <a id="redirect-link" href="https://shesayllc.com/">https://shesayllc.com/</a> ...</p>
+  <script>
+    (function () {
+      var link = document.getElementById("redirect-link");
+      if (link) {
+        var rawPath = window.location.pathname || "/";
+        var path = rawPath === "/index.html" ? "/" : "/" + rawPath.replace(/^\/+/, "");
+        var target = "https://shesayllc.com" + path + window.location.search + window.location.hash;
+        link.href = target;
+        link.textContent = target;
+      }
+    })();
+  </script>
+</body>
+</html>
